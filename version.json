@@ -1,0 +1,6 @@
+
+{
+  "app_version": 261222502,
+  "force_update": true,
+  "update_message": "<p><b><font color=\"#FFFF00\">Changelog: v5.0.2</font></b></p><p><b>Added</b></p>&#8226; Added new root detection points, including enhanced LSPosed detection.<br>&#8226; Added Anti-Mock Location/Fake GPS Location (not yet activated).<br>&#8226; Added Anti-Mock Camera/Fake Camera (not yet activated).<br><br><p><b>Improved</b></p>&#8226; Improved the detection algorithm for better stability and faster detection, contributing to overall application performance.<br>&#8226; Improved compatibility with armeabi-v7a devices.<br><br><p><b>Enhanced</b></p>&#8226; Enhanced Anti-Hook protection (Inline Hook and PLT/GOT Hook).<br>&#8226; Enhanced Screen Protection (not yet activated).<br>&#8226; Enhanced Anti-Overlay Attack protection (not yet activated).<br>&#8226; Enhanced Anti-Tamper protection.<br>&#8226; Enhanced Network Protection (SSL Pinning).<br>&#8226; Enhanced VPN and TOR detection (not yet activated).<br><br><p><b>Fixed</b></p>&#8226; Fixed false positives in Anti-Emulator detection on certain devices.<br>&#8226; Fixed a bug affecting Android 6.<br>&#8226; Fixed crashes and stale states caused by race conditions."
+}
