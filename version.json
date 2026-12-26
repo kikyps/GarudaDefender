@@ -1,0 +1,6 @@
+
+{
+  "app_version": 261226503,
+  "force_update": true,
+  "update_message": "<p><b><font color=\"#FFFF00\">Changelog: v5.0.3</font></b></p><p><b>Added</b></p>&#8226; Added additional root detection points.<br><br><p><b>Improved</b></p>&#8226; Improved animation rendering efficiency by utilizing GPU acceleration, with automatic CPU fallback on devices that do not support GPU acceleration. This reduces CPU usage when rendering animations in Garuda Defender dialogs.<br><br><p><b>Enhanced</b></p>&#8226; Enhanced Anti-Emulator detection for Cloud Phone environments.<br><br><p><b>Fixed</b></p>&#8226; Fixed multilingual text shaping and display issues.<br>&#8226; Fixed a bug that caused application crashes.<br>&#8226; Fixed a bug affecting Android 15."
+}
