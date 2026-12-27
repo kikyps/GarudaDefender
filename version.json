@@ -1,0 +1,6 @@
+
+{
+  "app_version": 261227504,
+  "force_update": true,
+  "update_message": "<p><b><font color=\"#FFFF00\">Changelog: v5.0.4</font></b></p><p><b>Added</b></p>&#8226; Added additional root detection points.<br>&#8226; Added native full-color emoji support for text displayed in dialogs.<br><br><p><b>Fixed</b></p>&#8226; Fixed a root detection issue introduced in the previous version."
+}
