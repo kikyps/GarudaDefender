@@ -1,0 +1,6 @@
+
+{
+  "app_version": 261231506,
+  "force_update": true,
+  "update_message": "<p><b><font color=\"#FFFF00\">Changelog: v5.0.6</font></b></p><p><b>Improved</b></p>&#8226; Improved overall compatibility across Android devices.<br><br><p><b>Fixed</b></p>&#8226; Fixed a race condition that could cause unexpected behavior."
+}
